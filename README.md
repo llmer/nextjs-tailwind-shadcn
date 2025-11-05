@@ -9,8 +9,7 @@ A modern, production-ready Next.js template with Tailwind CSS v4 and shadcn/ui p
 - **[Tailwind CSS v4](https://tailwindcss.com)** - Utility-first CSS framework
 - **[shadcn/ui](https://ui.shadcn.com)** - Re-usable components built with Radix UI
 - **[TypeScript](https://www.typescriptlang.org)** - Type safety
-- **[Lucide Icons](https://lucide.dev)** - Beautiful icon library
-- **[Phosphor Icons](https://phosphoricons.com)** - Additional icon options
+- **[Phosphor Icons](https://phosphoricons.com)** - Beautiful icon library
 
 ## Features
 
